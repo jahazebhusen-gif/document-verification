@@ -1,0 +1,5 @@
+flask
+easyocr
+opencv-python
+numpy
+python-dotenv
